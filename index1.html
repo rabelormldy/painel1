@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário!!!!</title>
+
+    <style>
+        body{
+            background-color: #550e88;
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            flex-direction: row;
+            justify-content: center;
+        }
+
+        .painel{
+            background-color: #9370DB;
+            margin: 0 auto;
+            width: 95%;
+            max-width: 1600px;
+            height: 90vh;
+            border-radius: 50px;
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            overflow: hidden;
+        }
+
+        .imagem-grande {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .imagem-grande img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            border-radius: 20px;
+            box-shadow: 0 0 30px 5px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .imagem-grande img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 50px 10px rgba(255, 255, 255, 0.4);
+        }
+
+        .botao-voltar {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            padding: 15px 30px;
+            background-color: white;
+            color: #550e88;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .botao-voltar:hover {
+            background-color: #f0f0f0;
+            transform: scale(1.1);
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .painel {
+                height: 90vh;
+                padding: 20px;
+            }
+
+            .botao-voltar {
+                top: 10px;
+                left: 10px;
+                padding: 10px 20px;
+                font-size: 1rem;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <button class="botao-voltar" onclick="voltar()">⬅ Voltar</button>
+
+    <div class="painel">
+
+        <div class="imagem-grande">
+            <img src="comum.jpg" alt="Mafê">
+        </div>
+
+    </div>
+
+    <script>
+        function voltar() {
+            window.history.back();
+        }
+    </script>
+
+</body>
+
+</html>
